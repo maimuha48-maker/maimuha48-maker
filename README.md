@@ -18,6 +18,7 @@ I build and troubleshoot enterprise network infrastructure. I hold a CCNA certif
 
 ## Featured project
 **Fire Home: Enterprise Real Estate Network Infrastructure**
+
 A full enterprise network with dual-ISP connectivity, VLAN segmentation, OSPF, PAT, secure SSH management, a site-to-site VPN, and wireless/IoT integration, built in Cisco Packet Tracer.
 
 ## Certifications
